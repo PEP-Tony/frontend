@@ -169,7 +169,7 @@
     "eslint-plugin-prettier": "^5.2.1",
     "eslint-plugin-qunit": "^8.1.2",
     "hex-rgb": "^5.0.0",
-    "html-entities": "^2.5.2",
+    "html-entities": "^2.6.0",
     "loader.js": "^4.7.0",
     "node-fetch": "^2.6.12",
     "postcss": "^8.5.1",
